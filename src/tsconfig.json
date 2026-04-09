@@ -1,0 +1,24 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "allowJs": true,
+    "outDir": "../dist",
+    "rootDir": ".",
+    "baseUrl": ".",
+    "skipLibCheck": true,
+    "moduleResolution": "Node16",
+    "module": "Node16",
+    "paths": {
+      "#controllers/*": ["lib/controllers/*"],
+      "#handlers/*": ["lib/handlers/*"],
+      "#models/*": ["lib/models/*"],
+      "#types/*": ["lib/types/*"],
+      "#utils/*": ["lib/utils/*"],
+      "#lib/*": ["lib/*"],
+      "#root/*": ["*"]
+    },
+    "composite": true,
+  },
+  "include": [".", "./**/*.json"],
+  "exclude": ["./tsconfig.json"]
+}

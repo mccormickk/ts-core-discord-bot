@@ -1,0 +1,16 @@
+{
+  "extends": "@sapphire",
+  "rules": {
+    "@typescript-eslint/no-base-to-string": 0,
+    "@typescript-eslint/no-throw-literal": 0,
+    "quotes": ["error", "single", { "avoidEscape": true, "allowTemplateLiterals": true }],
+    "sort-imports": "off",
+    "no-warning-comments": ["warn", { "terms": ["todo", "fixme", "error", "deprecated"] }],
+    "no-implicit-coercion": "off"
+  },
+  "parserOptions": {
+    "warnOnUnsupportedTypeScriptVersion": false,
+    "ecmaVersion": "latest",
+    "sourceType": "module"
+  }
+}

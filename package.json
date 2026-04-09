@@ -1,0 +1,55 @@
+{
+  "name": "ts-core-discord-bot",
+  "version": "1.0.0-release.9",
+  "description": "A modern, open-source Discord bot",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -b src",
+    "watch": "tsc -b src -w",
+    "start": "node --enable-source-maps dist/index.js",
+    "dev": "tsc-watch -b src --onSuccess \"node ./dist/index.js\"",
+    "lint": "eslint . --ext .ts",
+    "lint:fix": "eslint . --ext .ts --fix"
+  },
+  "contributors": [
+    {
+      "name": "DemonWayne"
+    },
+    {
+      "name": "mccormickk"
+    }
+  ],
+  "license": "Apache-2.0",
+  "imports": {
+    "#handlers/*": "./dist/lib/handlers/*.js",
+    "#controllers/*": "./dist/lib/controllers/*.js",
+    "#models/*": "./dist/lib/models/*.js",
+    "#types/*": "./dist/lib/types/*.js",
+    "#utils/*": "./dist/lib/utils/*.js",
+    "#lib/*": "./dist/lib/*.js",
+    "#root/*": "./dist/*.js"
+  },
+  "dependencies": {
+    "@discordjs/collection": "^2.1.1",
+    "@prisma/client": "^6.5.0",
+    "@sapphire/async-queue": "^1.5.5",
+    "@sapphire/discord.js-utilities": "^7.3.3",
+    "@sapphire/duration": "^1.2.0",
+    "@sapphire/framework": "^5.3.6",
+    "@sapphire/plugin-logger": "^4.1.0",
+    "@sapphire/plugin-subcommands": "^7.0.1",
+    "@sapphire/utilities": "^3.18.2",
+    "discord.js": "^14.21.0",
+    "dotenv": "^17.2.1"
+  },
+  "devDependencies": {
+    "@sapphire/decorators": "^6.2.0",
+    "@sapphire/eslint-config": "^5.0.6",
+    "@sapphire/ts-config": "^5.0.3",
+    "@typescript-eslint/parser": "^7.18.0",
+    "prettier-plugin-organize-imports": "^4.3.0",
+    "tsc-watch": "^7.1.1",
+    "typescript": "^5.8.3"
+  }
+}
